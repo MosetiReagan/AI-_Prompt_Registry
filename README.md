@@ -100,8 +100,8 @@ ai-prompt-registry/
 
 ```bash
 # Clone repository
-git clone https://github.com/ai-prompt-registry/ai-prompt-registry.git
-cd ai-prompt-registry
+git clone https://github.com/MosetiReagan/AI-_Prompt_Registry.git
+cd AI-_Prompt_Registry
 
 # Install dependencies using pnpm
 pnpm install
