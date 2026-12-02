@@ -8,3 +8,5 @@ coverage
 .env.local
 .cache
 data/
+apps/landing/.next/
+apps/landing/next-env.d.ts
